@@ -1,0 +1,607 @@
+[
+  {
+    "area_code": "AB",
+    "primary_town_or_area": "Aberdeen",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "AL",
+    "primary_town_or_area": "St Albans",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "B",
+    "primary_town_or_area": "Birmingham",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "BA",
+    "primary_town_or_area": "Bath",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "BB",
+    "primary_town_or_area": "Blackburn",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "BD",
+    "primary_town_or_area": "Bradford",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "BH",
+    "primary_town_or_area": "Bournemouth",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "BL",
+    "primary_town_or_area": "Bolton",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "BN",
+    "primary_town_or_area": "Brighton",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "BR",
+    "primary_town_or_area": "Bromley",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "BS",
+    "primary_town_or_area": "Bristol",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "BT",
+    "primary_town_or_area": "Belfast and Northern Ireland",
+    "uk_region": "Northern Ireland"
+  },
+  {
+    "area_code": "CA",
+    "primary_town_or_area": "Carlisle and Cumbria",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "CB",
+    "primary_town_or_area": "Cambridge",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "CF",
+    "primary_town_or_area": "Cardiff",
+    "uk_region": "Wales"
+  },
+  {
+    "area_code": "CH",
+    "primary_town_or_area": "Chester",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "CM",
+    "primary_town_or_area": "Chelmsford",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "CO",
+    "primary_town_or_area": "Colchester",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "CR",
+    "primary_town_or_area": "Croydon",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "CT",
+    "primary_town_or_area": "Canterbury",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "CV",
+    "primary_town_or_area": "Coventry",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "CW",
+    "primary_town_or_area": "Crewe",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "DA",
+    "primary_town_or_area": "Dartford",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "DD",
+    "primary_town_or_area": "Dundee",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "DE",
+    "primary_town_or_area": "Derby",
+    "uk_region": "East Midlands"
+  },
+  {
+    "area_code": "DG",
+    "primary_town_or_area": "Dumfries",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "DH",
+    "primary_town_or_area": "Durham",
+    "uk_region": "North East"
+  },
+  {
+    "area_code": "DL",
+    "primary_town_or_area": "Darlington",
+    "uk_region": "North East"
+  },
+  {
+    "area_code": "DN",
+    "primary_town_or_area": "Doncaster",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "DT",
+    "primary_town_or_area": "Dorchester",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "DY",
+    "primary_town_or_area": "Dudley",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "E",
+    "primary_town_or_area": "East London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "EC",
+    "primary_town_or_area": "Central London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "EH",
+    "primary_town_or_area": "Edinburgh",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "EN",
+    "primary_town_or_area": "Enfield",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "EX",
+    "primary_town_or_area": "Exeter",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "FK",
+    "primary_town_or_area": "Falkirk",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "FY",
+    "primary_town_or_area": "Blackpool",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "G",
+    "primary_town_or_area": "Glasgow",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "GL",
+    "primary_town_or_area": "Gloucester",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "GU",
+    "primary_town_or_area": "Guildford",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "HA",
+    "primary_town_or_area": "Harrow",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "HD",
+    "primary_town_or_area": "Huddersfield",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "HG",
+    "primary_town_or_area": "Harrogate",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "HP",
+    "primary_town_or_area": "Hemel Hempstead",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "HR",
+    "primary_town_or_area": "Hereford",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "HS",
+    "primary_town_or_area": "Outer Hebrides",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "HU",
+    "primary_town_or_area": "Hull",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "HX",
+    "primary_town_or_area": "Halifax",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "IG",
+    "primary_town_or_area": "Ilford",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "IP",
+    "primary_town_or_area": "Ipswich",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "IV",
+    "primary_town_or_area": "Inverness",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "KA",
+    "primary_town_or_area": "Kilmarnock",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "KT",
+    "primary_town_or_area": "Kingston upon Thames",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "KW",
+    "primary_town_or_area": "Kirkwall",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "KY",
+    "primary_town_or_area": "Kirkcaldy",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "L",
+    "primary_town_or_area": "Liverpool",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "LA",
+    "primary_town_or_area": "Lancaster and South Lakes",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "LD",
+    "primary_town_or_area": "Llandrindod Wells",
+    "uk_region": "Wales"
+  },
+  {
+    "area_code": "LE",
+    "primary_town_or_area": "Leicester",
+    "uk_region": "East Midlands"
+  },
+  {
+    "area_code": "LL",
+    "primary_town_or_area": "Llandudno",
+    "uk_region": "Wales"
+  },
+  {
+    "area_code": "LN",
+    "primary_town_or_area": "Lincoln",
+    "uk_region": "East Midlands"
+  },
+  {
+    "area_code": "LS",
+    "primary_town_or_area": "Leeds",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "LU",
+    "primary_town_or_area": "Luton",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "M",
+    "primary_town_or_area": "Manchester",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "ME",
+    "primary_town_or_area": "Rochester",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "MK",
+    "primary_town_or_area": "Milton Keynes",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "ML",
+    "primary_town_or_area": "Motherwell",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "N",
+    "primary_town_or_area": "North London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "NE",
+    "primary_town_or_area": "Newcastle upon Tyne",
+    "uk_region": "North East"
+  },
+  {
+    "area_code": "NG",
+    "primary_town_or_area": "Nottingham",
+    "uk_region": "East Midlands"
+  },
+  {
+    "area_code": "NN",
+    "primary_town_or_area": "Northampton",
+    "uk_region": "East Midlands"
+  },
+  {
+    "area_code": "NP",
+    "primary_town_or_area": "Newport",
+    "uk_region": "Wales"
+  },
+  {
+    "area_code": "NR",
+    "primary_town_or_area": "Norwich",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "NW",
+    "primary_town_or_area": "North West London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "OL",
+    "primary_town_or_area": "Oldham",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "OX",
+    "primary_town_or_area": "Oxford",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "PA",
+    "primary_town_or_area": "Paisley",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "PE",
+    "primary_town_or_area": "Peterborough",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "PH",
+    "primary_town_or_area": "Perth",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "PL",
+    "primary_town_or_area": "Plymouth",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "PO",
+    "primary_town_or_area": "Portsmouth",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "PR",
+    "primary_town_or_area": "Preston",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "RG",
+    "primary_town_or_area": "Reading",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "RH",
+    "primary_town_or_area": "Redhill",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "RM",
+    "primary_town_or_area": "Romford",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "S",
+    "primary_town_or_area": "Sheffield",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "SA",
+    "primary_town_or_area": "Swansea",
+    "uk_region": "Wales"
+  },
+  {
+    "area_code": "SE",
+    "primary_town_or_area": "South East London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "SG",
+    "primary_town_or_area": "Stevenage",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "SK",
+    "primary_town_or_area": "Stockport",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "SL",
+    "primary_town_or_area": "Slough",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "SM",
+    "primary_town_or_area": "Sutton",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "SN",
+    "primary_town_or_area": "Swindon",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "SO",
+    "primary_town_or_area": "Southampton",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "SP",
+    "primary_town_or_area": "Salisbury",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "SR",
+    "primary_town_or_area": "Sunderland",
+    "uk_region": "North East"
+  },
+  {
+    "area_code": "SS",
+    "primary_town_or_area": "Southend-on-Sea",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "ST",
+    "primary_town_or_area": "Stoke-on-Trent",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "SW",
+    "primary_town_or_area": "South West London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "SY",
+    "primary_town_or_area": "Shrewsbury",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "TA",
+    "primary_town_or_area": "Taunton",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "TD",
+    "primary_town_or_area": "Galashiels",
+    "uk_region": "Scotland"
+  },
+  {
+    "area_code": "TF",
+    "primary_town_or_area": "Telford",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "TN",
+    "primary_town_or_area": "Tonbridge",
+    "uk_region": "South East"
+  },
+  {
+    "area_code": "TQ",
+    "primary_town_or_area": "Torquay",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "TR",
+    "primary_town_or_area": "Truro and Cornwall",
+    "uk_region": "South West"
+  },
+  {
+    "area_code": "TS",
+    "primary_town_or_area": "Cleveland",
+    "uk_region": "North East"
+  },
+  {
+    "area_code": "TW",
+    "primary_town_or_area": "Twickenham",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "UB",
+    "primary_town_or_area": "Southall",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "W",
+    "primary_town_or_area": "West London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "WA",
+    "primary_town_or_area": "Warrington",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "WC",
+    "primary_town_or_area": "Central London",
+    "uk_region": "London"
+  },
+  {
+    "area_code": "WD",
+    "primary_town_or_area": "Watford",
+    "uk_region": "East of England"
+  },
+  {
+    "area_code": "WF",
+    "primary_town_or_area": "Wakefield",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "WN",
+    "primary_town_or_area": "Wigan",
+    "uk_region": "North West"
+  },
+  {
+    "area_code": "WR",
+    "primary_town_or_area": "Worcester",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "WS",
+    "primary_town_or_area": "Walsall",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "WV",
+    "primary_town_or_area": "Wolverhampton",
+    "uk_region": "West Midlands"
+  },
+  {
+    "area_code": "YO",
+    "primary_town_or_area": "York",
+    "uk_region": "Yorkshire and the Humber"
+  },
+  {
+    "area_code": "ZE",
+    "primary_town_or_area": "Shetland",
+    "uk_region": "Scotland"
+  }
+]
