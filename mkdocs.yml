@@ -1,0 +1,6 @@
+site_name: UK Postcode Areas and Format Reference (2026)
+repo_url: https://github.com/ripleysnest-star/uk-postcode-areas-reference-2026
+theme: readthedocs
+nav:
+  - Home: index.md
+  - Reference Data: reference.md
